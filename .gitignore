@@ -1,0 +1,20 @@
+# Build folders
+Debug/
+Release/
+
+# STM32CubeIDE
+.settings/
+.metadata/
+
+# Object files
+*.o
+*.d
+*.su
+
+# Executables
+*.elf
+*.map
+*.list
+
+# Logs
+*.log
